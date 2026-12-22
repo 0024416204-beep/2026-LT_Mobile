@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "768702235859",
+    "firebase_url": "https://lt-mobile-bt6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lt-mobile-bt6",
+    "storage_bucket": "lt-mobile-bt6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768702235859:android:4e659f40784f8134674026",
+        "android_client_info": {
+          "package_name": "com.example.bt6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClEfb36vYivCMltn-GRmjwYaHfZjeb-aU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
